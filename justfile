@@ -2,16 +2,16 @@ default:
     @just --list
 
 fmt:
-    npm run format
+    pnpm run format
 
 lint:
-    npm run lint
+    pnpm run lint
 
 test:
-    npm run test
+    pnpm run test
 
 dev:
-    npm run dev
+    pnpm run dev
 
 deploy:
-    npm run deploy
+    pnpm run deploy
