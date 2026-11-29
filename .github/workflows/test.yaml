@@ -11,14 +11,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+      - uses: pnpm/action-setup@v6
       - uses: actions/setup-node@v6
         with:
           node-version: lts/*
-      - run: npm install
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
       - name: Setup Biome
         uses: biomejs/setup-biome@v2
         with:
           version: 1.7.3 # Should match version in package.json
       - name: Run Biome
         run: biome ci .
-      - run: npm run test
+      - run: pnpm run test
