@@ -2,3 +2,14 @@ allowBuilds:
   esbuild: true
   sharp: true
   workerd: true
+
+overrides:
+  # @cloudflare/vitest-pool-workers pins wrangler exactly; keep it on the version
+  # the rest of the project uses (also fixes GHSA-36p8-mvp6-cv38).
+  wrangler: 4.168.0
+  # miniflare pins ws exactly 8.18.0 (GHSA-96hv-2xvq-fx4p fixed in 8.21.0).
+  ws: 8.21.0
+  # Newest releases inside the release-cooldown window; pnpm would otherwise
+  # resolve postcss 8.5.34 and rollup 4.68.9.
+  postcss: 8.5.33
+  rollup: 4.68.8
