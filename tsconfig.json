@@ -8,7 +8,7 @@
 		"moduleResolution": "bundler",
 		"types": [
 			"@cloudflare/workers-types",
-			"@cloudflare/vitest-pool-workers",
+			"@cloudflare/vitest-plugin/types",
 			"@cloudflare/workers-types/experimental"
 		],
 		"skipLibCheck": true
