@@ -16,7 +16,7 @@
 	"devDependencies": {
 		"@biomejs/biome": "2.6.9",
 		"@cloudflare/vitest-pool-workers": "^0.8.66",
-		"@cloudflare/workers-types": "^4.20250823.0",
+		"@cloudflare/workers-types": "^5.20261127.1",
 		"typescript": "^7.0.2",
 		"vitest": "3.2.4",
 		"wrangler": "^4.4.0"
