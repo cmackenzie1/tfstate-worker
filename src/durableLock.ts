@@ -1,5 +1,5 @@
 import { DurableObject } from "cloudflare:workers";
-import type { Bindings } from "hono/dist/types/types";
+import type { Bindings } from "hono/types";
 import type { LockInfo } from "./index";
 
 export type LockResult = {
