@@ -5,10 +5,11 @@ allowBuilds:
 
 overrides:
   # Keep wrangler on the version the rest of the project uses (also fixes
-  # GHSA-36p8-mvp6-cv38); 4.169.0 is still inside the release-cooldown window.
-  wrangler: 4.168.0
-  # miniflare pins ws exactly 8.18.0 (GHSA-96hv-2xvq-fx4p fixed in 8.21.0).
-  ws: 8.21.0
+  # GHSA-36p8-mvp6-cv38).
+  wrangler: 4.170.0
+  # miniflare pins ws exactly 8.18.0; override it to a patched release
+  # (GHSA-96hv-2xvq-fx4p fixed in 8.21.0, GHSA-37g9-w4hg-h9qr fixed in 8.23.0).
+  ws: 8.23.0
   # Newest releases inside the release-cooldown window; pnpm would otherwise
   # resolve postcss 8.5.34 and rollup 4.68.9.
   postcss: 8.5.33
