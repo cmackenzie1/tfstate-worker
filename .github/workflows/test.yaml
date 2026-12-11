@@ -20,7 +20,7 @@ jobs:
       - name: Setup Biome
         uses: biomejs/setup-biome@v2
         with:
-          version: 2.6.9 # Should match version in package.json
+          version: 2.6.10 # Should match version in package.json
       - name: Run Biome
         run: biome ci .
       - run: pnpm run test
