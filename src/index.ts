@@ -110,7 +110,7 @@ app.on(["UNLOCK", "DELETE"], "/states/:projectName/lock", async (c) => {
 
 	const locker = c.env.TFSTATE_LOCK.get(c.env.TFSTATE_LOCK.idFromName(key));
 
-	const unlockInfo = await c.req.json();
+	const unlockInfo = await c.req.json<LockInfo>();
 	const lockResult = await locker.unlock(unlockInfo);
 	if (lockResult.status === "error") {
 		console.info("State unlock error", {
@@ -139,7 +139,7 @@ app.on(["LOCK", "PUT"], "/states/:projectName/lock", async (c) => {
 
 	const locker = c.env.TFSTATE_LOCK.get(c.env.TFSTATE_LOCK.idFromName(key));
 
-	const lockInfo = await c.req.json();
+	const lockInfo = await c.req.json<LockInfo>();
 	const lockResult = await locker.lock(lockInfo);
 	if (lockResult.status === "already_locked") {
 		console.info("State already locked", { projectName, key });
